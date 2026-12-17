@@ -1,0 +1,31 @@
+            .title {
+                color: red;
+                font-family: Helvetica;
+                margin-bottom: 5px;
+                text-align: center;
+            }
+            .text {
+                color: black;
+                font-size: 140%;
+                margin-bottom: 5px;
+            }
+            .hidden {
+                display: none;
+            }
+            .background {
+                background-color:green;
+            }
+            .button {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+  
+                background-color: red;
+                border-radius: 12px;
+                color: black;
+                font-family: Arial, sans-serif;
+                font-size: 300%;
+                margin: 30px auto 12px auto;
+            } 
+
+                
