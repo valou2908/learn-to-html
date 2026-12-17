@@ -1,0 +1,80 @@
+<DOCTYPE html>
+    <html>
+        <head>
+            <style>
+            .title {
+                color: red;
+                font-family: Helvetica;
+                font-weight:bold;
+                font-size: 300%;
+                margin-bottom: 5px;
+                text-align: center;
+            }
+            .text {
+                color: black;
+                font-family: Arial, sans-serif;
+                font-size: 140%;
+                margin-bottom: 5px;
+            }
+            .hidden {
+                display: none;
+            }
+            .background {
+                background-color:green;
+            }
+            .button {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+  
+                background-color: red;
+                width: 90%;
+                height: 35%;
+                border-radius: 12px;
+                color: black;
+                font-family: Arial, sans-serif;
+                font-size: 300%;
+                margin: 30px auto 12px auto;
+            }
+
+                
+            </style>
+        </head>
+        <body class="background">
+            <section style="display:block; width:80%; background-color:#20A302; padding:15px; margin-bottom:15px; border-radius:15px; border-radius: 15px; margin: 30px auto; ">
+                <p class="title">La maison de Mili</p>
+                <p class="text">La maison de Mili, vous accueil dans sont
+                nouveau restaurent vous pourez retrouver tous les services ci 
+                dessous :</p>
+                <button class="button">Menu</button>
+                <section class="menu_panel; hidden">
+                    <p class="title">Menu</p>
+                    <p class="text"> Notre menu ce compose de :</br>
+                    - Pizza 9,50€</br>
+                    - Raclette 2 perssone 32,99€</br>
+                    - Paella 12€</br>
+                    - Menu du Jour 16,84€</br>
+                    - Coca cola 3€</br>
+                    - Eau 1,99€ </br>
+                    </p>
+                </section>
+                <button class="button">Addition</button>
+                <section class="addition_panel; hidden">
+                    <p class="title">Vos achats</p>
+                    <p class="text">Vous avez acheter :</br>
+                    - 2 Pizza 19€</br>
+                    - 1 Eau 3,97€
+                    </p>
+                </section>
+                <button class="button">Payer</button>
+                <section class="addition_panel; hidden">
+                    <p class="text">Vous devez payer 22,97€</br>
+                    <button class="paye">Payer l'addition</button>
+                </section>
+            </section>
+        </body>
+    </html>
+
+        
+    
+        
